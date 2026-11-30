@@ -320,10 +320,15 @@ https://gist.github.com/MachadoMitra/d0105d9672dcffd333a5a0c032ad3464 (seções 
 ## 7. Cadastro do produto no Sankhya Pass (passo do desenvolvedor, fora do código)
 
 1. Publicar o app externamente.
-2. Na tela de administração, criar o produto e copiar a **URL do produto** (`https://skw-agent.mitralab.io/sankhya-auth/{hash}`).
-3. Pedir ao **time do Sankhya Pass, na Sankhya**, o cadastro do produto, enviando o **nome do produto** (nome da tela no menu) e a **URL**.
-4. A Sankhya devolve **client-id** e **client-secret**: preencher na tela de administração.
-5. Liberar o produto a cada cliente que contratar (CODPARC) e cadastrar a integração dele.
+2. Abrir um ticket em https://suporte.mitralab.io com o texto do gate "Aplicação que usa o Sankhya Pass" (system prompt): o
+   que o produto faz, o link publicado, o id do projeto e do workspace, quem usa, o acesso embutido e o responsável.
+3. O suporte da Mitra cadastra o produto em nome do dono do projeto e devolve a **URL do produto**
+   (`https://skw-agent.mitralab.io/sankhya-auth/{hash}`).
+4. Procurar o **time do Sankhya Pass, na Sankhya**, com o **nome do produto** (nome da tela no menu) e a **URL**. Cada produto
+   tem o próprio client: nunca use o `client-sankhya-om` nem o de outro produto.
+5. A Sankhya devolve **client-id** e **client-secret**: preencher na tela de administração. O secret não vai para o chat, o
+   ticket nem o repositório.
+6. Liberar o produto a cada cliente que contratar (CODPARC) e cadastrar a integração dele.
 
 A partir do cadastro, a tela aparece no menu de **todos** os clientes do Sankhya OM, inclusive dos que não contrataram
 (fluxo 1 da seção 2).
